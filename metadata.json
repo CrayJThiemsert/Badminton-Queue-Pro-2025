@@ -1,0 +1,5 @@
+{
+  "name": "Badminton Queue Pro (Thai)",
+  "description": "A smart badminton court management app that uses Gemini AI to organize matches, balance skill levels, and track scores.",
+  "requestFramePermissions": []
+}
